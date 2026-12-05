@@ -1,0 +1,219 @@
+{
+  "version": "2.4.5-openwrt.186",
+  "notes": "",
+  "force": false,
+  "files": {
+    "386": {
+      "url": "https://github.com/PoriyaVali/drmobile-updates/releases/download/2.4.5/DoctorMobile-2.4.5-openwrt.186-386.tar.gz",
+      "sha256": "e6fd1e067036b221ba5ac63bedf9bd7db565b05991af72db7fa0c8d2d08fe72e",
+      "size": 43727695,
+      "part_size": 4194304,
+      "parts": [
+        "0188583d4ae1c5a9ee1825057660de730941c261e1f1f1f034a1ba7815a8b6bf",
+        "f5df390043156a52b4640460cd1303392698c9b45961a589ce7d6552d0c87f72",
+        "ac0f00e486d6dc67fce62fee60bd0f1623bc2a1e4333facd621bc34bf211bad7",
+        "6730fd5194f4e9bf8307c9f326d6ac73e44309deafa59c7167ab639c48c8d12c",
+        "c7d0cced22ceca8dde15bb5a94d0618aedb12f9ca4329468c4461a14edf0f455",
+        "0898eaf2899439381da3500ee1698bbc3024a08ffb6e35fcf7d1dde922a49d82",
+        "ff49f12fc9488c75b5e5cbd8e0635cd2fd1619f82b312de6af57feb06a5509c1",
+        "d275169e9380e4b5fbc494b70eaf58351971a7b40f9b2000c5c49d51b311f112",
+        "713c2419658281867a1b56a17faef3fe46d6a1bfa3a0a48b3957442f5bcfa9db",
+        "facc426fc2839544af229a4ef5bd6b952a24d1b2fa827fdef5e4d45aae28f924",
+        "791f695fcff67241bd21d9731c669ccb84b5022dfd0a0841f75c06b59b24a1d0"
+      ]
+    },
+    "amd64": {
+      "url": "https://github.com/PoriyaVali/drmobile-updates/releases/download/2.4.5/DoctorMobile-2.4.5-openwrt.186-amd64.tar.gz",
+      "sha256": "a992a3ea0dfa85244f180c51e4c834affd4e06f22b2e7232919776df59e2b56d",
+      "size": 50593413,
+      "part_size": 4194304,
+      "parts": [
+        "e94e58589c97dfef76e1dd0247051bb45b7995793d3627f9c028498bd0053262",
+        "f69a0137ae32cfe7ef910c8b286b955a191e9f72b934027481ce6c418d91ded2",
+        "310d1db07d849d22bcb79c86732952a362d1d08373af0ba020895025c05057af",
+        "fea41112ebf0cd18ff0c41f2bec4a79e269a765ea413871bb7dd05fa0d3afbcd",
+        "3f49d49a71b012f47bd544d645c9ec0e7cbe75329678a7a8a815fabe0b3a3630",
+        "aca66421c1382dc6c94d8b1133d3758252eb15efe2414f32a90416b6c9e080c6",
+        "433486f3dc0f68af5e5bb27bfd2ad7f8180a263c35cb34f28a4c71d5ca9ab234",
+        "75f5e7e11f4fe04e363efe85792f75c6111ec5a794aac9477662d2d8448992ab",
+        "053056c958b9983aaa2468887204ff4403bb8a4675a4b715e0e865990aac97cb",
+        "3d72cdffccf65b11a69f3e169f395baa56b456fbe8cc3b2fbadcb0d1b6d92e0c",
+        "6f3e4b7b2bb13156a80438d04961025f7d738be7bd85af14ae31f942877aac37",
+        "0571cd24ca2bd194f0cd9f4cb8e58fbcd41a1016ecb990dba14a60eba5968c72",
+        "fd7140ca0c838a294637e4f7728a8ce2776fae9362cd781d1ae242a59dc917eb"
+      ]
+    },
+    "arm64": {
+      "url": "https://github.com/PoriyaVali/drmobile-updates/releases/download/2.4.5/DoctorMobile-2.4.5-openwrt.186-arm64.tar.gz",
+      "sha256": "c03634a55021c04b10cb03fbd60663b46458cc90dd6856e4d0803d10d1ca56f6",
+      "size": 45962365,
+      "part_size": 4194304,
+      "parts": [
+        "64b8503b6a72270e121ac1dd8d052f9ab04e70a4ae943aa633487633fa84741a",
+        "4d0f84335936bad6841521200c69bce770fe61d84217738eb30d7c1c49bc91c4",
+        "1a9239b6636d73316b3d08e5ee27a5a9f86230bb72aa58e660dee7925da8e146",
+        "6ac719136075b964fdf50ac1f53b2fdbf08008af22843fafe4a3481e6c0e60ae",
+        "63e0424e3aa13db8be6f3cef5cfdb58e774c119ad84a6654ae1f1d7f2db86eb5",
+        "9c20d9bc958c40582176abcac4a91075041279f67c88b1dbca88fe45ce40ff49",
+        "b6607398b2f4585ecdb15fec3929a61caff952277fb5e36cb82135b358a5dcfd",
+        "3afcf76b5737194d528f1949f8fbe63ae8b5583e2f94a5fa2b35df8753669683",
+        "b356df7f2f681e63d2e287be1ddc99f991409fa794a4a76c0aa26e9821b2b0bb",
+        "8892e3ed3ca48c4e8695f5f152ee0df5a7fbdfb9e3eeb2896e51fc5de321f579",
+        "feba8abdf52866a9bdef241782c69ffbaf6f5fd3cc5fd30e3116c866738ecf5a"
+      ]
+    },
+    "armv5": {
+      "url": "https://github.com/PoriyaVali/drmobile-updates/releases/download/2.4.5/DoctorMobile-2.4.5-openwrt.186-armv5.tar.gz",
+      "sha256": "6e4de45f6c2d98db5e1c36b152dbcffcd624d5d23aa57ade8bdf33f9ac18a515",
+      "size": 43231561,
+      "part_size": 4194304,
+      "parts": [
+        "95254cc751d2f74c0743e40e44fdb0dcc82295acae3de32f6132dc2c9ed261d5",
+        "b80158e1d71db416d95bc145918b68e63e19221a3deafc53c78d6dffbc3e3b95",
+        "37f73282711ff16282faad3a40edbafb56e867e4e7ed383fb3db46425332873c",
+        "c1e38934e8fa9758a70958e9c56819f347f094f1fae5094e62fd1b7af784f387",
+        "e59d72752648323ee368deea68c5fca3bb6cb95838dfa598ff4b07434e955a28",
+        "13f1d29ab4ecdde8bd36d7459e8866cfaebf4069c4b2ee0d20e3bcb9f0b43aed",
+        "2ec36efd3ea45c8b1e16d1a588b2660441396514b56aaeba3c6cb399739e28bf",
+        "e0ba909b6ccb080b03ffb20660d8f3e2e60b36e5735e153b2a227c9d788ed834",
+        "4d832de7fcb5c7a6a2520b6b739280861ebe1e5c9b453b92b5066e2155ccc286",
+        "818f72ecffbd9677ddd52e13c78cece5a31eda64fc21aeafa5dbdb57e92dab0b",
+        "825b8b352d6e117dfc4152c434b9d4dce3d2c5f59951f8fee55b44a324716040"
+      ]
+    },
+    "armv7": {
+      "url": "https://github.com/PoriyaVali/drmobile-updates/releases/download/2.4.5/DoctorMobile-2.4.5-openwrt.186-armv7.tar.gz",
+      "sha256": "0ec3dd4114f472e3d609d1ebd6144e361ea2bd8656ddd1e168f9989eacca7e77",
+      "size": 43124265,
+      "part_size": 4194304,
+      "parts": [
+        "0bf8d63d77292f2314db42d3b928e81e3c7384f14724d4ff28f7cac69171f725",
+        "c19254218977168ccd365f71100ab08a28441a6cef3108db91de3e63607e9339",
+        "28ea7d38b8933305c98820ddbaef2fec6c45a4877a30000bfbcaf788e7c75e43",
+        "a02bffa0de2ccf7229817bc5f690c7feba538907c5602e03fbb34eb2a5c6f417",
+        "22894065dd4608859397f3daeabd3c507b2dce026331c1644f2886eb961ba802",
+        "d836e18eca3a2063e6f3a43fdc4d14db42f2a9c871ca0b8cce4de63309841a03",
+        "a6be605946bf9c0bd0463e6e2639bb77b982c3f8226d242d9e2339a2ac09f627",
+        "538def861c90a3e895c198b752e635c2849f00d48d919d20b15cc21ad6260c56",
+        "0f2864cf73d8ccd2983ee5239e90322f0d8f17bd28d4f79ce8449361acf8e510",
+        "4248467f6d46001ad280e58b667c6da3b5d130d9e98d4d5e8ea847fc43bf0244",
+        "abeb822708e55dffe75c983496323ba99ccf6297ff1df77305875b6457d960c4"
+      ]
+    },
+    "loongarch64": {
+      "url": "https://github.com/PoriyaVali/drmobile-updates/releases/download/2.4.5/DoctorMobile-2.4.5-openwrt.186-loongarch64.tar.gz",
+      "sha256": "14cce5547ab32b34d72ff0a33ff8746fdebf0f39e9576a046c4b28b28f309875",
+      "size": 43696987,
+      "part_size": 4194304,
+      "parts": [
+        "42ba5f824a97c2972564295e0cf5ccbae4f402e3a4ad2dd7daeabdff0aa8e779",
+        "43ccbcbd4b85c2d2c07f0012d73ba135171adcfde8fe660ec5ddd7fe86862940",
+        "63802106c726be86cb111ce67875006d886055e2ed70c4f5ec0fb46d2c8d8658",
+        "acda5b8cd260b8426d20eb88830f8131f88c9d4e2dcc0070af752c1853149cf3",
+        "1e71a6d8535fbc0f7c3787d67eba4a623c35a135ae4c02be13b938b60152a2e9",
+        "1d5a05c3c755c76c71951d92def0f8172cc507ad4bcedf018c9b7414946c86d4",
+        "fb292f801a42a1295d7a60dc11051a169c439a7fa4bc43fe4fb9c25f3ed10829",
+        "63f02ba95578894ffa3eb4027804e0b054a0aa423c0bb87fdf2d55418325b6ff",
+        "2386f2016929648aa27fe9acc889d4e0d0334fead609d53a94f2b3111f8c17ab",
+        "876f259e8d82ce2eb0d14e7b721ba643bb4a0f3c7f0d0e9a00dd584a9e83b9d6",
+        "d25928774600844f32031cb8413b9b4466ed6169263ef3b1b0a56217ad94236c"
+      ]
+    },
+    "mips": {
+      "url": "https://github.com/PoriyaVali/drmobile-updates/releases/download/2.4.5/DoctorMobile-2.4.5-openwrt.186-mips.tar.gz",
+      "sha256": "a8dd73933d5daa07b87c97f3bfdc02762a9751f1392792d1468f671864641ae2",
+      "size": 42147618,
+      "part_size": 4194304,
+      "parts": [
+        "7c8fe4f76fe9db0dab6c41149abec79366a8492e58bcbc8f9deb7291e2aa2f7d",
+        "75b1bb65c9f933d2931256b0197f50c45f777cd13e727c3797db24c72c8496a0",
+        "fd7c69da102121a7e7d2c14ff39a962b31b5809c965341a817fbf08c717a24c8",
+        "29f2d7378216d1d6d29c44d03614a6a1cacfc1604e1fedbc0e4ab5741c4915bf",
+        "b271d5d9f2dbda00ee37e4ed7f9935887fb4902b482b11bd15d362deff176c8a",
+        "ff28cf4af209a920f832fa87d2ffc8b9d7e699524135618398e9cd5dc9f87e49",
+        "52219258fcdf67e80dd9bba32d11a87a593ad5e40ed14ad868105b2963d93031",
+        "4d9273541c2c6edf4d02403e1f03df63577d128af153ad0b1c4315565b403e2f",
+        "235b700f34bc8a0c8ef3ce033ea4ed8d4af934e70764b0be6a7dda7dce3cb11c",
+        "2c54e666dcd46b1b8b4d3559e27c46fb03695917507387905c2a891a8914fbb2",
+        "0a6efa9e9a084b40280c2d057f96d5b02a8a65e3c571c21b45fc26d3ccd13258"
+      ]
+    },
+    "mips64": {
+      "url": "https://github.com/PoriyaVali/drmobile-updates/releases/download/2.4.5/DoctorMobile-2.4.5-openwrt.186-mips64.tar.gz",
+      "sha256": "fb33e0d34f462b12c00c91380a6192c6ccfc6204dec6bc1bafec0f962d7538ef",
+      "size": 41027884,
+      "part_size": 4194304,
+      "parts": [
+        "e9f5bc6d57ae67bd351dde5b3e03cda5b7299ecab22d6f75d7dad7f7c16ac84c",
+        "23ff1e25a69cab089e4e4217e03ff09fb9d0cda3927d3c39e3f324085121ddc0",
+        "1e6d4c03e739c87086efd004f5492ad42e1dadeebc7af1b08b0be39babef80fd",
+        "e8a0899f1b29f981995fc1d6b00f669ccd7be69c94abf2108bf45a6a55fa4aec",
+        "4de8aced739b0635049a1fb2ef9f03106023e96052af6bcaa72e1597bc2a9a28",
+        "91bdb84b1a70fd4adc3b115a42e98c4b0c046a0c813e0174bd107da535fdcae0",
+        "f2a964811faca7f1400f246a307ea0390ec2ffdae190d8fa03ad332725cb3e6a",
+        "98b97c08809f803d45418a17e25a97b02fba9760adf7af12f5a4a987405d1e16",
+        "0f7ba3a399aba86ee57d7182a9a251e06c631614ccf1b8c0903f95a924daf210",
+        "e1ac1f4ffcb5a6d31de9544f7772ad57e5fe6aaddae1ab9ae74ae9bb4e9a163e"
+      ]
+    },
+    "mips64le": {
+      "url": "https://github.com/PoriyaVali/drmobile-updates/releases/download/2.4.5/DoctorMobile-2.4.5-openwrt.186-mips64le.tar.gz",
+      "sha256": "2bd5bfdcddcada1560f1b8310dcb8a5ea0ae4021711d2b9a63ba5e4e233c2e59",
+      "size": 40153100,
+      "part_size": 4194304,
+      "parts": [
+        "5f0ad3bfa465e18b813661c6d23583f04d12809fe6c552c0bb2ead3f540bcbd4",
+        "7ed8360e8b20069a4dd820fd429a7a074544bd5014544a3dc7361ce751db1dcf",
+        "48e8287eba54183b99731e968205cb149a64c4c49b2e8486815776116936537d",
+        "57bf45125134b6d0e3a3989cbd017154c1c3399182622a9cc9d0622c1749f2e9",
+        "e5cbcf20a67b171e4504b9ca0900564d605bf4114b2f749cd1bc3183509c1a61",
+        "d4d26182c3adb75b9d4d8aac3685a399a3969f82e5d8b92f84f8a6b42f83ec1b",
+        "e4e99cc23980e915282990d69c8e37109de5ad1f405a6d66e2c9b14fb6a967ab",
+        "d76a1353dae67d8abba3c8c9667b86e300a977b94aa2eb6175ee32f0e2d53a3e",
+        "1e06dff5498bca82654ad51d39c857dfd67c2f51d11bb837a9e40561ee805406",
+        "23f1043e615f3c04ceaddb98e882b19b785a73fff3fcc70dffb567040f0c31e7"
+      ]
+    },
+    "mipsle": {
+      "url": "https://github.com/PoriyaVali/drmobile-updates/releases/download/2.4.5/DoctorMobile-2.4.5-openwrt.186-mipsle.tar.gz",
+      "sha256": "5c7345678e98110b7154594b9579568722d7cee2bdadee916098f629010d8a50",
+      "size": 41384069,
+      "part_size": 4194304,
+      "parts": [
+        "074be47e04abe269cb7ae2558b0b8ad9f7323451027e0844435347e10ae7937d",
+        "974a5c59e1e98ea44e4ca51633de9f20b4af81c7c711b6325b877d8414832edc",
+        "57e5a5ff0d0246b1403141f0f7910e1b85effcc664067057ead6e247e6afd6a9",
+        "f6ff09c6c3bcda702810a8ac3a5243f034694b4afcf51dae71c6b91e4c77a0f0",
+        "b69f3db4b5ddcaa6ebcbe67621b2023e5db936e9ed0df38d84135570104df2ef",
+        "e0de11368209f23ab79e3d68a7af558c2b06f9d3008633ef021ff3d3e05f0b2c",
+        "706962fef8084b6c84ed54c20414674ddd6775ed607be1af553f289282ed091a",
+        "cbc2f41320c8dab897139f3e06afa926371ed1894ae0636a1af15975887ec1ee",
+        "f0f983dc27899a69420806e3b021990810c8042ac22f82b2ca8966c913a8d9bf",
+        "c77ab698f9789461be87d5faede212836100c2b03f5545b5dccba17338a581f3"
+      ]
+    },
+    "riscv64": {
+      "url": "https://github.com/PoriyaVali/drmobile-updates/releases/download/2.4.5/DoctorMobile-2.4.5-openwrt.186-riscv64.tar.gz",
+      "sha256": "5b6c622873bc166f93a6517d298efc64109442df9286f1b6e8a5cd9b1b8fdc28",
+      "size": 42952264,
+      "part_size": 4194304,
+      "parts": [
+        "dd80d375687fa87e4e4c20ffd212ca54bc4a109bc78fa34a37c90634fe8e4ade",
+        "494f52a7c9a333c480459f7ff585074c8a8da263e0a748730f9f92cd9a5063f0",
+        "5e0bb3ac7f509cdbac594cd68b6046ae5aefbad0da9634c1f010779eea5381bf",
+        "fc26603911d4400ce6d8181ebf8efdd44428916c5747c867602cec86b56d33a3",
+        "e20172edc4a5832b58578d8d4fab425d61ce404915e5d9c8d62455d8baf4f10f",
+        "90c4f17e94a21768350c2f62046027b60cae052fb6b1087d8d26fdc722d2113a",
+        "04ad7ccf69eb0e6f1a3c20073c91e31f2e0be4d1d2884367eff46d8fd1dd5015",
+        "266d41e09017c99f7978343f33e6b29de55bd498902ac384ad3969681ba6b6d3",
+        "2045765c28bdaea8f71cd48467b80468359e869cb3b4dd41b83cdbf52f4d9b2b",
+        "d0b529355e9494f25e0b175a24dbcdfc8b9e08f04de992c35f0bc4825ced19c4",
+        "f095bb5ab3b25f89a65285b1282a6e52c05a5bb180a472f5932e18a5034c7d0c"
+      ]
+    }
+  },
+  "app": {
+    "version": "2.4.5+186",
+    "url": "https://github.com/PoriyaVali/drmobile-updates/releases/download/2.4.5/DrOpenWRT-2.4.5-android.apk"
+  }
+}
