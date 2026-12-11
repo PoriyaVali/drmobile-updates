@@ -45,7 +45,8 @@ arm_build() {
 	if grep -Eq '^CPU architecture:[[:space:]]*([7-9]|AArch64)' /proc/cpuinfo && grep -Eqw 'vfpv3|vfpv4|vfpd32' /proc/cpuinfo; then
 		echo armv7; else echo armv5; fi
 }
-byte_order() { dd if=/bin/busybox bs=1 skip=5 count=1 2>/dev/null | od -An -tu1 | tr -d ' '; }
+# Uses dd+tr rather than od (od is disabled in default OpenWrt BusyBox).
+byte_order() { dd if=/bin/busybox bs=1 skip=5 count=1 2>/dev/null | tr '\001\002' '12'; }
 feed=$(. /etc/openwrt_release; printf '%s' "${DISTRIB_ARCH:-}")
 case "$feed" in
 	aarch64*) cpu=arm64 ;;
@@ -80,13 +81,19 @@ trap 'exit 1' HUP INT TERM
 fetch() {
 	for try in 1 2 3; do
 		rm -f "$2"
+		started=$(date +%s)
 		if command -v curl >/dev/null 2>&1; then
-			curl -fsSL --connect-timeout 20 --max-time 120 -o "$2" "$1" 2>/dev/null && return 0
+			curl -fsSL --connect-timeout 20 --max-time 60 -o "$2" "$1" 2>/dev/null && return 0
 		elif command -v uclient-fetch >/dev/null 2>&1; then
-			uclient-fetch -q -T 30 -O "$2" "$1" 2>/dev/null && return 0
+			uclient-fetch -q -T 20 -O "$2" "$1" 2>/dev/null && return 0
 		else
-			wget -q -T 30 -O "$2" "$1" 2>/dev/null && return 0
+			wget -q -T 20 -O "$2" "$1" 2>/dev/null && return 0
 		fi
+		# No answer for the whole timeout: the host is blocked (GitHub on
+		# many Iranian lines drops packets silently), not a line that broke
+		# off. Waiting twice more would keep the user staring at nothing for
+		# a minute and a half; the next source is asked at once.
+		[ $(($(date +%s) - started)) -lt 18 ] || return 1
 		[ "$try" = 3 ] || sleep $((try * 3))
 	done
 	return 1
@@ -176,11 +183,16 @@ installed=''
 # resolve BASE URL: the archive link, which may be relative to the manifest
 # (as the relay publishes them); empty unless https.
 resolve() {
+	out=''
 	case "$2" in
-		https://*) printf '%s' "$2" ;;
-		*://*|'') ;;
-		/*) printf '%s%s' "$(printf '%s' "$1" | sed -E 's#^(https://[^/]+).*#\1#')" "$2" ;;
-		*) printf '%s/openwrt/%s' "$1" "$2" ;;
+		https://*) out=$2 ;;
+		*://*|'') return ;;
+		/*) out="$(printf '%s' "$1" | sed -E 's#^(https://[^/]+).*#\1#')$2" ;;
+		*) out="$1/openwrt/$2" ;;
+	esac
+	case "$out" in
+		*[[:space:]\"\'*?\[\]]*) ;;
+		https://*) printf '%s' "$out" ;;
 	esac
 }
 
@@ -244,6 +256,8 @@ for old in /tmp/drmobile-get-*; do
 done
 need=200000
 [ -f "$part" ] && need=$((need - $(du -k "$part" | cut -f1)))
+[ -d "$dir" ] && need=$((need - $(du -sk "$dir" | cut -f1)))
+[ "$need" -gt 0 ] || need=0
 free=$(df -Pk /tmp | awk 'NR==2 {print $4}')
 [ "${free:-0}" -gt "$need" ] || fail 'not enough free memory in /tmp (200 MB needed).'
 
@@ -253,7 +267,7 @@ if [ -n "$pmirrors" ]; then
 	# router has. It gives up after 20 tries in a row bring no piece (about
 	# 17 minutes without progress); a mirror failing three times running
 	# gives way to the next.
-	set -- $pmirrors
+	set -f; set -- $pmirrors; set +f
 	count=$#
 	total=$(printf '%s' "$pieces" | wc -w)
 	mkdir -p "$dir"
@@ -264,7 +278,6 @@ if [ -n "$pmirrors" ]; then
 		got=''
 		[ ! -f "$dir/$name" ] || got=$(sha256sum "$dir/$name" | cut -d' ' -f1)
 		while [ "$got" != "$want" ]; do
-			[ "$failures" -lt 20 ] || fail "the download kept failing; run the same command again later: it goes on from piece $((n + 1)) of $total."
 			url=$(eval "printf '%s' \"\${$index}\"")
 			got=''
 			if piece "$url.$name" "$dir/$name.new"; then
@@ -278,6 +291,7 @@ if [ -n "$pmirrors" ]; then
 			fi
 			rm -f "$dir/$name.new"
 			failures=$((failures + 1))
+			[ "$failures" -lt 20 ] || fail "the download kept failing; run the same command again later: it goes on from piece $((n + 1)) of $total."
 			# A source failing three times running gives way to the next,
 			# which is not made to wait for the first one's failures.
 			if [ $((failures % 3)) = 0 ] && [ "$count" -gt 1 ]; then rotate; fi
@@ -303,7 +317,7 @@ else
 	# The whole file, resumed where the downloader can: up to 40 tries with a
 	# growing pause, a mirror that fails three times running gives way to the
 	# next.
-	set -- $mirrors
+	set -f; set -- $mirrors; set +f
 	count=$#
 	index=1 failures=0 pause=5 try=1 delivered=0
 	ok=0
@@ -321,10 +335,11 @@ else
 		# Progress made: a line that drops, not a source that fails. Stay, retry soon.
 		if [ "$now" -gt "$before" ]; then failures=0 pause=5; eval "good_$index=1"; delivered=1; else failures=$((failures + 1)); fi
 		if [ "$failures" -ge 3 ] && [ "$count" -gt 1 ]; then rotate; failures=0; fi
-		say "download interrupted at ${have} MB; trying again in ${pause} s (attempt $((try + 1)) of 40)"
+		try=$((try + 1))
+		[ "$try" -le 40 ] || break
+		say "download interrupted at ${have} MB; trying again in ${pause} s (attempt $try of 40)"
 		sleep "$pause"
 		pause=$((pause * 2)); [ "$pause" -le 60 ] || pause=60
-		try=$((try + 1))
 	done
 	[ "$ok" = 1 ] || fail "the download kept failing; run the same command again later: it goes on from ${have:-0} MB."
 	mv -f "$part" "$work/release.tar.gz"
@@ -334,12 +349,17 @@ tar -xzf "$work/release.tar.gz" -C "$work/release"
 rm -f "$work/release.tar.gz"
 dir=$(find "$work/release" -mindepth 1 -maxdepth 1 -type d -name 'DoctorMobile-*' | head -n 1)
 [ -n "$dir" ] && [ -f "$dir/install.sh" ] || fail 'the archive has no install.sh.'
+was_enabled=$(uci -q get drmobile.main.enabled 2>/dev/null || true)
 if [ -z "$installed" ]; then
 	say 'installing (with the firmware packages it needs)'
 	sh "$dir/install.sh" --install-deps </dev/null
 else
 	say "updating $installed to $version"
 	sh "$dir/install.sh" </dev/null
+	if [ "$was_enabled" = 1 ] && [ -x /usr/libexec/drmobile-action ]; then
+		say 'restarting the VPN'
+		/usr/libexec/drmobile-action start </dev/null || say 'could not restart the VPN automatically; reconnect from LuCI or Dr.OpenWRT'
+	fi
 fi
 }
 main "$@" </dev/null
