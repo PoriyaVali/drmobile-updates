@@ -1,10 +1,10 @@
 {
-  "version": "2.4.2",
-  "url": "https://github.com/PoriyaVali/drmobile-updates/releases/download/2.4.2/DoctorMobile-2.4.2-android-universal.apk",
+  "version": "2.4.6",
+  "url": "https://github.com/PoriyaVali/drmobile-updates/releases/download/2.4.6/DoctorMobile-2.4.6-android-universal.apk",
   "urls": {
-    "arm64-v8a": "https://github.com/PoriyaVali/drmobile-updates/releases/download/2.4.2/DoctorMobile-2.4.2-android-arm64-v8a.apk",
-    "armeabi-v7a": "https://github.com/PoriyaVali/drmobile-updates/releases/download/2.4.2/DoctorMobile-2.4.2-android-armeabi-v7a.apk"
+    "arm64-v8a": "https://github.com/PoriyaVali/drmobile-updates/releases/download/2.4.6/DoctorMobile-2.4.6-android-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/PoriyaVali/drmobile-updates/releases/download/2.4.6/DoctorMobile-2.4.6-android-armeabi-v7a.apk"
   },
-  "notes": "فروشگاه یکپارچه و خرید محصولات دیجیتال، تب «مالی» و ارسال رسید کارت‌به‌کارت، دکمهٔ اتصال نئونی و سازگار با گوشی‌های کوچک، تحلیل هوشمند شبکه و تنظیمات هر اپراتور، دانلود آپدیت متناسب با پردازندهٔ گوشی، پایداری بیشتر mdns و رفع ده‌ها باگ.",
+  "notes": "کاهش چشمگیر مصرف رم، پردازنده و باتری، پایداری بیشتر هسته‌ها در پس‌زمینه (به‌ویژه Sing-box، Mihomo، MDns و TrustTunnel)، بهبود سرعت اسکن MDns و رفع باگ‌های امنیتی و پایداری.",
   "force": true
 }
