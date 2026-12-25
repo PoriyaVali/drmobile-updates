@@ -1,6 +1,6 @@
 {
-  "version": "2.4.6",
-  "url": "https://github.com/PoriyaVali/drmobile-updates/releases/download/2.4.6/DoctorMobile-2.4.6-windows-x64-setup.exe",
-  "notes": "کاهش مصرف رم و پردازنده، پایداری بیشتر هسته‌ها و بازیابی نرم‌تر ByeDPI، بهبود سرعت اسکن MDns و رفع باگ‌های مسیریابی، امنیتی و پایداری.",
+  "version": "2.5.0",
+  "url": "https://github.com/PoriyaVali/drmobile-updates/releases/download/2.5.0/DoctorMobile-2.5.0-windows-x64-setup.exe",
+  "notes": "تغییرات چشم گیر در همه بخش ها",
   "force": true
 }
