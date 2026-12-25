@@ -1,10 +1,10 @@
 {
-  "version": "2.4.6",
-  "url": "https://github.com/PoriyaVali/drmobile-updates/releases/download/2.4.6/DoctorMobile-2.4.6-android-universal.apk",
+  "version": "2.5.0",
+  "url": "https://github.com/PoriyaVali/drmobile-updates/releases/download/2.5.0/DoctorMobile-2.5.0-android-universal.apk",
   "urls": {
-    "arm64-v8a": "https://github.com/PoriyaVali/drmobile-updates/releases/download/2.4.6/DoctorMobile-2.4.6-android-arm64-v8a.apk",
-    "armeabi-v7a": "https://github.com/PoriyaVali/drmobile-updates/releases/download/2.4.6/DoctorMobile-2.4.6-android-armeabi-v7a.apk"
+    "arm64-v8a": "https://github.com/PoriyaVali/drmobile-updates/releases/download/2.5.0/DoctorMobile-2.5.0-android-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/PoriyaVali/drmobile-updates/releases/download/2.5.0/DoctorMobile-2.5.0-android-armeabi-v7a.apk"
   },
-  "notes": "کاهش چشمگیر مصرف رم، پردازنده و باتری، پایداری بیشتر هسته‌ها در پس‌زمینه (به‌ویژه Sing-box، Mihomo، MDns و TrustTunnel)، بهبود سرعت اسکن MDns و رفع باگ‌های امنیتی و پایداری.",
+  "notes": "تغییرات چشم گیر در همه بخش ها",
   "force": true
 }
